@@ -1,0 +1,35 @@
+
+body{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+button{
+    background: none;
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+.d-flex{
+    display: flex;
+}
+.f-d-coloumn{
+    flex-direction: column;
+}
+.justy-space-between{
+    justify-content: space-between;
+}
+.d-block{
+    display: block;
+}
+.d-none{
+    display: none;
+}
+
+/* below is the typography styles */
+h1{
+margin: 0;
+color: #fff;
+}
+
+/* typography styles end here */

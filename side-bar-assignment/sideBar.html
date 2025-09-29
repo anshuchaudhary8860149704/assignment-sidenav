@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="UTF-8">
+<title>Side Bar Page</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="">
+<script src=""></script>
+<head>
+    <link rel="stylesheet" href="sideBar.css">
+    <link rel="stylesheet" href="sideBarColors.css">
+    <link rel="stylesheet" href="commonClass.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap" rel="stylesheet">
+    <script src="sideBar.js"></script>
+    <script src="dashBoard.js"></script>
+    <script src="taskManagment.js"></script>
+    <script src="settings.js"></script>
+    
+</head>
+<body>
+
+<main class="side-bar-page">
+    <nav class="side-bar-nav d-flex">
+        <div class="side-bar-left-column d-flex f-d-coloumn justy-space-between">
+            <div class="side-bar-left-column-upper  d-flex f-d-coloumn">
+                <!-- using svg icons for fast loading and also we can directly embed svg instead of img tag 
+                if svg manupulation is required -->
+                <button id="expend-chevron-1"  class="left-colum-upper-btns btn-common extra-bottom-space alway-bright for-expand-nav">
+                    <img 
+                    src="sideBarAssets/workspace-svgrepo.svg"
+                    alt="layout-icon"
+                    class="icons"
+                    />
+                </button>
+                <button id="overview" onclick="loadDashBorad()" class="left-colum-upper-btns btn-common for-expand-nav">
+                    <img 
+                    src="sideBarAssets/layout-16-svgrepo-com.svg"
+                    alt="layout-icon"
+                    class="icons"
+                    />
+                </button>
+                <button id="task-managment" onclick="loadTaskManagment()" class="left-colum-upper-btns btn-common">
+                    <img 
+                    src="sideBarAssets/task-management-svgrepo-com.svg"
+                    alt="layout-icon"
+                    class="icons"
+                    />
+                </button>
+
+            </div>
+            <div class="side-bar-left-column-bottom d-flex f-d-coloumn">
+                <button onclick="settings()" class="left-colum-bottom-btns btn-common ">
+                    <img 
+                    src="sideBarAssets/settings-svgrepo-com.svg"
+                    alt="xyz-icons"
+                    class="icons"
+                    />
+                </button>
+                <button class="left-colum-bottom-btns btn-common">
+                    <img 
+                    src="sideBarAssets/profile-round-1342-svgrepo-com.svg"
+                    alt="xyz-icons"
+                    class="icons"
+                    /> 
+                </button>
+            </div>
+
+        </div>
+        <div id="right-column" class="side-bar-right-column ">
+            <div class="right-column-static d-flex f-d-coloumn">
+                <div class="action-title-wrapper d-flex">
+                    <h1 id="right-title" class="title">Welcome</h1>
+                    <button id="expend-chevron" class="right-column-static-btn btn-common extra-bottom-space">
+                        <img 
+                        src="sideBarAssets/chevron-right-svgrepo-com.svg"
+                        alt="xyz-icons"
+                        class="icons"
+                        /> 
+                    </button>
+                </div>
+
+                <input id="input-search" type="text" class="input-search" placeholder="Search...">
+                
+                <!-- <button class="right-column-static-btn btn-common">
+                    <img 
+                    src=" sideBarAssets/search-svgrepo-com.svg"
+                    alt="xyz-icons"
+                    class="icons"
+                    />
+                </button> -->
+            </div>
+            <div id="dynamicly-change-element"  class="right-column-dynamic">
+               
+                
+            </div>
+        </div>
+
+    </nav>
+
+</main>
+
+</body>
+</html>

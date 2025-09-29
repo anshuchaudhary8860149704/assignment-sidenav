@@ -1,0 +1,11 @@
+/* below are the css colors used in side nav */
+
+:root {
+    --dark-side-nav-color: #000000; 
+    --transparent: transparent;
+    --shade-gray:#808080;
+    --shade-gray-light:#80808069;
+    --shade-title:#ffffffa8;
+    --shade-white:#ffffff;
+    --shae-dark-1:#242424;
+  }

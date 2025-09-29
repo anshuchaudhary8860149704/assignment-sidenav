@@ -1,0 +1,192 @@
+/* below styles are in pure vannila css  */
+
+
+.side-bar-page{
+    width: 100%;
+    min-height: 100vh;
+    background: var(--shade-gray);
+}
+.side-bar-nav{
+    background: var(--dark-side-nav-color);
+    width: fit-content;
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    min-height: calc(100vh - 100px);
+    max-height: calc(100vh - 100px);
+    border-radius: 8px;
+    overflow: hidden;
+}
+.side-bar-left-column{
+    border-right: 1px solid var(--shade-gray-light);
+    padding: 20px 10px 20px 20px;
+}
+.side-bar-right-column{
+    padding: 20px 20px 20px 10px;
+    width: 33px;
+    transition: width 0.05s linear;
+}
+
+.btn-common{
+    width: 30px;
+    height: 30px;
+    margin-bottom: 10px;
+    filter: brightness(0.6);
+}
+.btn-common:hover{
+    background: var(--shade-gray-light);
+    border-radius: 4px;
+    filter: brightness(1);
+}
+.btn-common.alway-bright{
+    filter: brightness(1);
+}
+
+.btn-common.extra-bottom-space{
+    margin-bottom: 20px;
+}
+.left-colum-upper-btns{
+   
+}
+.icons{
+    width: 100%;
+}
+
+.side-bar-right-column.expended{
+    width: 300px;
+    transition: width 0.05s linear;
+}
+.title{
+    display: none;
+}
+
+.side-bar-right-column.expended .action-title-wrapper {
+justify-content: space-between;
+}
+.side-bar-right-column.expended .action-title-wrapper .right-column-static-btn .icons {
+    transform: rotate(-180deg);
+    transition: transform 0.3s linear;
+}
+
+.input-search{
+    background: url("sideBarAssets/search-svgrepo-com.svg") no-repeat 6px center;
+    background-size: 16px 16px;
+    width: 0px;
+    height: 29px;
+    padding: 0px;
+    margin: 0px;
+    border: 1px solid var(--shade-gray-light);
+    border-radius: 8px;
+    filter: brightness(0.7);
+    padding-left: 29px;
+}
+.input-search::placeholder{
+    visibility: hidden;
+    width: 0px;
+}
+.expended .input-search{
+    width: calc(100% - 30px);
+    transition: width 0.4s linear;
+    
+}
+
+.expended .input-search::placeholder{
+    visibility: visible;
+    width: auto;
+}
+.input-search:focus{
+outline: none;
+}
+
+/* dynamically change elements style */
+.menu-item-holder{
+   margin-top: 10px;
+}
+.menu-item-holder:last-child{
+    margin-bottom: 100px;
+}
+.section-title{
+    font-size: 14px;
+    color: var(--shade-title);
+    font-weight: normal;
+    padding: 10px;
+}
+.menu-items{
+    justify-content: flex-start;
+    font-size: 16px;
+    color: var( --shade-white);
+    font-weight: 500;
+    align-items: center;
+    margin-bottom: 5px;
+}
+.item-icon-holder:hover,.over-view:hover{
+    background: var(--shae-dark-1);
+    border-radius: 10px;
+}
+.menu-icon{
+    margin-right: 10px;
+}
+.menu-item-holder .menu-icon{
+    width: 20px;
+    height: 20px;    
+}
+.menu-icon-chev{
+    width: 20px;
+    transform: rotate(90deg);
+}
+.item-icon-holder{
+    width: 100%;
+    justify-content: space-between;
+    padding: 7px;
+}
+.over-view{
+    padding: 7px;
+}
+.item-inner-holder{
+    align-items: center;
+}
+
+/* setting default view style for chevron and titles */
+
+.title,.section-title,.item-name,.menu-icon-chev{
+    display: none;
+}
+
+.expended .title,
+.expended .item-name,
+.expended .section-title,
+.expended .menu-icon-chev {
+  display: unset;
+}
+.expended .item-icon-holder{
+    padding: 10px;
+}
+.expended .over-view{
+    padding: 10px;
+}
+
+.sub-menu-items{
+    /* padding-left: 62px;
+    padding-top: 18px; */
+    width: -webkit-fill-available;
+    text-align: left;
+    margin: 10px 10px 10px 10px;
+    padding: 0px;
+    display: none;
+}
+.expend-accordian .sub-menu-items{
+    display: block;
+}
+.micro-items{
+    list-style: none;
+    padding: 10px 10px 10px 20px;
+    border-radius: 10px;
+    margin-bottom: 5px;
+}
+.micro-items:hover{
+    background: var(--shae-dark-1);   
+}
+.right-column-dynamic{
+    max-height: 100%;
+    overflow: scroll;
+}
